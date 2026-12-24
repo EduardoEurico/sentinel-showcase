@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Sentinel v2.0
+# 🛡️ Sentinel
 
 ### Plataforma de auditoria de segurança de aplicações (ASPM) com análise assistida por IA
 
